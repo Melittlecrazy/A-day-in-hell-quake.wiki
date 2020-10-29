@@ -13,3 +13,6 @@ With enough players to give feedback on the level the use of the their feedback 
 
 ### 2020-10-21 Everything can be better with items
 This isn't supposed to sound casual and it needs to keep a professional thing. But at the same time, it's better to read and will give the player a nicer thought process on the map. Now on the topic of Items, EVERYONE and their mother loves Items in games to make the gameplay better. There's the weapons to the ammo for the weapons, then to health so players can destroy their enemies. Although, there are limitations to said items, the limited quantity. But that doesn't really work in a deathmatch setting cause of the fast spawn rates.
+
+### 2020-10-28 Is this enough cover?
+The need of cover in an open map is very important to not spawn kill the team but that tends to also work with some players. The addition of more pillars and walls are necessary for additional coverage with out making it too covered. 
